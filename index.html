@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern To-Do App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="todo-container">
+        <h1>Task Manager</h1>
+        
+        <form id="todo-form">
+            <input type="text" id="todo-input" placeholder="What needs to be done?" autocomplete="off" required>
+            <button type="submit" id="add-btn">Add</button>
+        </form>
+
+        <ul id="todo-list">
+            <!-- Tasks will be injected here dynamically by JavaScript -->
+        </ul>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
